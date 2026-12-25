@@ -31,7 +31,7 @@ export const stats = [
   { value: '15+', label: 'Projects shipped, across mobile apps and web platforms' },
   { value: '6K+', label: 'Downloads across SnapCut and Makki AutoCare' },
   { value: '#1', label: 'On CTF Square, Pakistan’s national CTF platform' },
-  { value: '1st', label: 'CodeX 3.0, against 188 programmers' },
+  { value: '1st', label: 'CodeX 4.0, against 208 programmers from 13 universities' },
 ];
 
 /** Logos shown under the hero. `invert` flips black logos in the dark theme. */
@@ -138,12 +138,44 @@ export type Achievement = {
   org: string;
   date: string;
   text: string;
-  logo: string;
+  logo?: string;
   photo?: string;
   tint: string;
 };
 
 export const achievements: Achievement[] = [
+  {
+    rank: '#1',
+    title: 'Top of the leaderboard',
+    event: 'CTF Square',
+    org: 'National CERT, Pakistan',
+    date: 'Dec 2026',
+    text: 'First on the all-time individual leaderboard of Pakistan’s national capture-the-flag platform, among 1,900+ players: 27,980 points from 124 challenges solved.',
+    logo: '/img/logos/pkcert.png',
+    photo: '/img/me/ctf-leaderboard.webp',
+    tint: 'var(--tint-sage)',
+  },
+  {
+    rank: '1st',
+    title: 'Winner, Competitive Programming',
+    event: 'CodeX 4.0',
+    org: 'Namal University',
+    date: 'Dec 2026',
+    text: 'National inter-university contest with 208 participants from 13 universities. My second CodeX win in a row.',
+    logo: '/img/logos/namal.png',
+    photo: '/img/me/codex4-trophy.webp',
+    tint: 'var(--tint-green)',
+  },
+  {
+    rank: '1st',
+    title: 'Winner, Competitive Coding',
+    event: 'AWS Hackathon',
+    org: 'AWS Student Builder Group, University of Mianwali',
+    date: 'Dec 2026',
+    text: 'The group’s first hackathon. Won the coding contest with my teammate Muhammad Shariq Khan.',
+    photo: '/img/me/aws-certificate.webp',
+    tint: 'var(--tint-sky)',
+  },
   {
     rank: '1st',
     title: 'Winner, Competitive Programming',
@@ -156,14 +188,23 @@ export const achievements: Achievement[] = [
     tint: 'var(--tint-green)',
   },
   {
-    rank: '#1',
-    title: 'Top of the leaderboard',
-    event: 'CTF Square',
-    org: 'National CERT, Pakistan',
+    rank: '17th',
+    title: '17th of 801 teams',
+    event: 'CSS CTF 2026',
+    org: 'Cybersecurity Society Sydney',
+    date: 'Oct 2026',
+    text: 'International CTF with team Namal. We solved every challenge for the full 2,066 points, so the order came down to time.',
+    photo: '/img/me/css-ctf-ranking.webp',
+    tint: 'var(--tint-blue)',
+  },
+  {
+    rank: 'Top 6%',
+    title: '36th of 552 teams',
+    event: 'battleCTF Qualifier',
+    org: 'BUG|PWN and Cyber.industries',
     date: 'Nov 2026',
-    text: 'First on the individual leaderboard of Pakistan’s national capture-the-flag platform: 16,480 points from 82 challenges solved.',
-    logo: '/img/logos/pkcert.png',
-    photo: '/img/me/ctf-leaderboard.webp',
+    text: 'International CTF across pwn, web, OT/ICS and vulnerability research, played as team BlueX.',
+    photo: '/img/me/battlectf.webp',
     tint: 'var(--tint-sage)',
   },
   {

@@ -16,8 +16,11 @@ export const person = {
   nationality: { '@type': 'Country', name: 'Pakistan' },
   homeLocation: { '@type': 'Place', name: 'Lahore, Pakistan' },
   award: [
+    '#1 on the CTF Square all-time individual leaderboard, National CERT Pakistan (2026)',
+    'Winner, Competitive Programming, CodeX 4.0 (Namal University, 2026)',
+    'Winner, Competitive Coding, AWS Hackathon (AWS Student Builder Group, University of Mianwali, 2026)',
     'Winner, Competitive Programming, CodeX 3.0 (Namal University, 2025)',
-    '#1 on the CTF Square individual leaderboard, National CERT Pakistan',
+    '17th of 801 teams, CSS CTF 2026 (Cybersecurity Society Sydney)',
     '2nd Runner-Up, Speed Programming, AUREX 2026 (Bahria University)',
     '3rd, On Spot Programming, Visio Spark (COMSATS University, 2025)',
   ],

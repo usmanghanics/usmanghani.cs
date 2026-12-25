@@ -6,7 +6,7 @@ import { SITE_URL, me, ogImage } from '@/data/site';
 import { JsonLd, crumbs, person } from '@/lib/seo';
 
 const desc =
-  'About Usman Ghani: software engineer in Lahore, computer science at Namal University, Software & Application Engineer at Veloq, apps live on Google Play and the App Store, winner of CodeX 3.0.';
+  'About Usman Ghani: software engineer in Lahore, computer science at Namal University, Software & Application Engineer at Veloq, apps live on Google Play and the App Store, winner of CodeX 4.0 and #1 on CTF Square.';
 
 export const metadata: Metadata = {
   title: { absolute: 'About Usman Ghani: Software Engineer in Lahore' },
@@ -76,16 +76,16 @@ export default function About() {
           <Achievements />
           <div className="photos" style={{ marginTop: 20 }}>
             <figure data-reveal>
-              <a className="photo-zoom" href="/img/me/codex-trophy.webp" target="_blank" rel="noopener" data-zoom="1st Position trophy, Competitive Programming, CodeX 3.0, Namal University">
-                <img src="/img/me/codex-trophy.webp" alt="1st Position trophy, Competitive Programming, CodeX 3.0, Namal University" width={895} height={1200} loading="lazy" />
+              <a className="photo-zoom" href="/img/me/codex4-trophy.webp" target="_blank" rel="noopener" data-zoom="1st Position trophy, Competitive Programming, CodeX 4.0, Namal University">
+                <img src="/img/me/codex4-trophy.webp" alt="1st Position trophy, Competitive Programming, CodeX 4.0, Namal University" width={722} height={1599} loading="lazy" />
               </a>
-              <figcaption>CodeX 3.0 trophy, 5 December 2025</figcaption>
+              <figcaption>CodeX 4.0 trophy, 18 December 2026</figcaption>
             </figure>
             <figure data-reveal>
               <a className="photo-zoom" href="/img/me/ctf-leaderboard.webp" target="_blank" rel="noopener" data-zoom="CTF Square individual leaderboard with Usman Ghani at number one">
-                <img src="/img/me/ctf-leaderboard.webp" alt="CTF Square individual leaderboard with Usman Ghani at number one" width={1000} height={750} loading="lazy" />
+                <img src="/img/me/ctf-leaderboard.webp" alt="CTF Square individual leaderboard with Usman Ghani at number one" width={1227} height={749} loading="lazy" />
               </a>
-              <figcaption>CTF Square leaderboard, National CERT</figcaption>
+              <figcaption>CTF Square leaderboard, 25 December 2026</figcaption>
             </figure>
             <figure data-reveal>
               <a className="photo-zoom" href="/img/me/aurex-team.webp" target="_blank" rel="noopener" data-zoom="Usman Ghani with the AUREX 2026 winners at Bahria University, Islamabad">

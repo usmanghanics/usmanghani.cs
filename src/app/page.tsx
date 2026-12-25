@@ -77,7 +77,7 @@ export default function Home() {
                   <img className="pad" src="/img/logos/namal.png" alt="" width={36} height={36} />
                   <span>
                     <b>1st</b>
-                    <small>CodeX 3.0</small>
+                    <small>CodeX 4.0</small>
                   </span>
                 </span>
                 <span>
@@ -166,7 +166,7 @@ export default function Home() {
               <h2 className="title" id="ach-title">
                 Awards and <span className="accent">rankings</span>.
               </h2>
-              <p className="lead">National programming contests and Pakistan’s national capture-the-flag platform. Tap a photo to see it in full.</p>
+              <p className="lead">National programming contests, international CTFs and Pakistan’s national capture-the-flag platform. Tap a photo to see it in full.</p>
             </div>
           </div>
           <Achievements />

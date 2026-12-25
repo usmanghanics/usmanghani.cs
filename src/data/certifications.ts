@@ -10,7 +10,7 @@ export type Certification = {
   logo: string;
   date: string;
   image: string;
-  group: 'Core' | 'AI and data' | 'Web' | 'Business and automation';
+  group: 'Core' | 'Cybersecurity and CTFs' | 'AI and data' | 'Web' | 'Business and automation';
 };
 
 const img = (file: string) => `/img/certificates/${file}`;
@@ -22,6 +22,12 @@ export const certifications: Certification[] = [
   { id: 'uci-blockchain', name: 'The Blockchain', issuer: 'University of California, Irvine', logo: '', date: 'Jun 2025', image: img('The_Blockchain.webp'), group: 'Core' },
   { id: 'ibm-ai-fundamentals', name: 'Artificial Intelligence Fundamentals', issuer: 'IBM', logo: 'ibm', date: 'Aug 2024', image: img('ArtificialIntelligenceFundamentals-IBM.webp'), group: 'Core' },
   { id: 'google-play-listing', name: 'Google Play Store Listing Certificate', issuer: 'Google Play Academy', logo: 'googleplay', date: 'Jul 2024', image: img('GooglePlayStoreListingCertificate-GooglePlayAcademy.webp'), group: 'Core' },
+  { id: 'css-ctf-2026', name: 'CSS CTF 2026: Return of Nexus, 17th of 801 teams', issuer: 'Cybersecurity Society Sydney', logo: '', date: 'Oct 2026', image: img('css-ctf-2026.webp'), group: 'Cybersecurity and CTFs' },
+  { id: 'battlectf-2026', name: 'battleCTF Qualifier, 36th of 552 teams', issuer: 'BUG|PWN and Cyber.industries', logo: '', date: 'Nov 2026', image: img('battlectf-qualifier.webp'), group: 'Cybersecurity and CTFs' },
+  { id: 'kbxac-ctf-2026', name: 'kBxAc CTF 2026, 131st of 291 teams', issuer: 'kBxAc', logo: '', date: 'Oct 2026', image: img('kbxac-ctf-2026.webp'), group: 'Cybersecurity and CTFs' },
+  { id: 'hacktheweb-ctf-2026', name: 'HackTheWeb CTF 2026', issuer: 'Peshawar Pentesters', logo: '', date: 'Dec 2026', image: img('hacktheweb-ctf-2026.webp'), group: 'Cybersecurity and CTFs' },
+  { id: 'deadface-ctf-2026', name: 'DEADFACE CTF 2026 Competitor', issuer: 'Cyber Hacktics', logo: '', date: 'Oct 2026', image: img('deadface-ctf-2026.webp'), group: 'Cybersecurity and CTFs' },
+  { id: 'hp-cybersecurity', name: 'Introduction to Cybersecurity Awareness', issuer: 'HP LIFE', logo: '', date: 'Sep 2024', image: img('introductiontocybersecurity-hp.webp'), group: 'Cybersecurity and CTFs' },
   { id: 'fcc-js', name: 'JavaScript Algorithms and Data Structures', issuer: 'freeCodeCamp', logo: 'freecodecamp', date: 'Jul 2024', image: img('Javascriptalgorithmsanddatastructures.webp'), group: 'Web' },
   { id: 'fcc-responsive', name: 'Responsive Web Design', issuer: 'freeCodeCamp', logo: 'freecodecamp', date: 'Jul 2024', image: img('Responsivewebdesign.webp'), group: 'Web' },
   { id: 'ibm-ai', name: 'Artificial Intelligence', issuer: 'IBM', logo: 'ibm', date: 'Aug 2024', image: img('ArtifificialIntelligence-IBM.webp'), group: 'AI and data' },
@@ -30,7 +36,6 @@ export const certifications: Certification[] = [
   { id: 'google-ai-ads', name: 'AI-Powered Ads', issuer: 'Google Analytics Academy', logo: 'google', date: 'Aug 2024', image: img('AIpoweredADcertification-GoogleAnalyticsAcademy.webp'), group: 'AI and data' },
   { id: 'accenture-data', name: 'Data Analytics and Visualization Job Simulation', issuer: 'Accenture, Forage', logo: '', date: 'Aug 2024', image: img('dataanalytics-Accenture(Forage).webp'), group: 'AI and data' },
   { id: 'goldman-excel', name: 'Excel Skills for Business Job Simulation', issuer: 'Goldman Sachs, Forage', logo: '', date: 'Aug 2024', image: img('excel_skills-GoldmanSachs(Forage).webp'), group: 'AI and data' },
-  { id: 'hp-cybersecurity', name: 'Introduction to Cybersecurity Awareness', issuer: 'HP LIFE', logo: '', date: 'Sep 2025', image: img('introductiontocybersecurity-hp.webp'), group: 'Core' },
   { id: 'airslate-bpa', name: 'Business Process Automation', issuer: 'airSlate', logo: '', date: 'Aug 2025', image: img('BusinessProcessAutomation-airSlate.webp'), group: 'Business and automation' },
   { id: 'airslate-use-cases', name: 'Automation in Action: Industry Use Cases', issuer: 'airSlate', logo: '', date: 'Aug 2025', image: img('AutomationinactionIndustryusecases-airslate.webp'), group: 'Business and automation' },
   { id: 'airslate-analytics', name: 'Workflow Analytics', issuer: 'airSlate', logo: '', date: 'Aug 2025', image: img('AirslateworkflowAnalytics-airSlate.webp'), group: 'Business and automation' },
@@ -40,4 +45,4 @@ export const certifications: Certification[] = [
   { id: 'freelancing', name: 'Freelancing Professional Certification', issuer: 'Institute of Management, Technology and Finance', logo: '', date: 'Aug 2025', image: img('FreelancingProfessionalCertification-InstituteOfManagement_technology_and_finance.webp'), group: 'Business and automation' },
 ];
 
-export const groups: Certification['group'][] = ['Core', 'Web', 'AI and data', 'Business and automation'];
+export const groups: Certification['group'][] = ['Core', 'Cybersecurity and CTFs', 'Web', 'AI and data', 'Business and automation'];

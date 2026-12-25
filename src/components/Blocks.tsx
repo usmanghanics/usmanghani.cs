@@ -221,7 +221,7 @@ export function Achievements() {
               <img className="ach-big-logo" src={a.logo} alt={`${a.org} logo`} loading="lazy" />
             )}
             <span className="ach-rank">{a.rank}</span>
-            {a.photo && (
+            {a.photo && a.logo && (
               <span className="ach-logo">
                 <img src={a.logo} alt={`${a.org} logo`} loading="lazy" />
               </span>

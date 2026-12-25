@@ -5,7 +5,7 @@ import { certifications, groups } from '@/data/certifications';
 import { ogImage } from '@/data/site';
 import { JsonLd, crumbs, person } from '@/lib/seo';
 
-const desc = 'Certificates earned by Usman Ghani from Meta, Microsoft, IBM, UC Irvine, Google and others, in mobile development, AI, the web and security.';
+const desc = 'Certificates earned by Usman Ghani from Meta, Microsoft, IBM, UC Irvine, Google and others, in mobile development, AI, the web, security and CTF competitions.';
 
 export const metadata: Metadata = {
   title: 'Certificates',
@@ -24,7 +24,7 @@ export default function Certificates() {
             <span className="accent">Certificates</span>
           </h1>
           <p className="lead">
-            {certifications.length} certificates in mobile development, AI, security, the web and automation. My internship certificate from Fatima Group is listed with my experience.
+            {certifications.length} certificates in mobile development, AI, security and CTFs, the web and automation. My internship certificate from Fatima Group is listed with my experience.
           </p>
         </div>
       </header>
